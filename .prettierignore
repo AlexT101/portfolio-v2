@@ -12,3 +12,6 @@ package-lock.json
 
 # Assets
 *.svg
+
+# Local tooling
+.claude/
